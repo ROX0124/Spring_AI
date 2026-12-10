@@ -14,6 +14,9 @@ import java.util.Map;
 @RestController
 @RequestMapping("/api")
 public class ChatController {
+    /** 한국어 응답을 강제하는 System Prompt */
+    private static final String KOREAN_SYSTEM_PROMPT = "한국어로 답변하세요";
+
     private final ChatClient chatClient;
 
     public ChatController(ChatClient.Builder builder) {
@@ -57,5 +60,6 @@ public class ChatController {
         String answer = chatClient.prompt(prompt).call().content();
         return Map.of( "answer", answer);
     }
+
 
 }
