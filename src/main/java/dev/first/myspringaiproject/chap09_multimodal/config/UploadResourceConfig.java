@@ -1,5 +1,6 @@
 package dev.first.myspringaiproject.chap09_multimodal.config;
 
+import dev.first.myspringaiproject.chap09_multimodal.service.ImageGenService;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.servlet.config.annotation.ResourceHandlerRegistry;
 import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
